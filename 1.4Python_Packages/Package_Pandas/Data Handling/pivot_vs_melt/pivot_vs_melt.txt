@@ -1,0 +1,37 @@
+Real data comes in 2 shapes:
+1. Long Format (Tidy Data)
+    Each row = 1 observation
+    Good for analysis, filtering, plotting
+    Example: month, city, temp -> 1 row = 1 city in 1 month
+
+2. Wide Format (Report Data)
+    Each row = 1 subject, many columns
+    Good for reading, Excel reports, comparison
+    Example: month, Delhi, Mumbai -> 1 row = 1 month, all cities together
+
+We keep converting between them. That's what pivot/melt do.
+
+1. Pivot: Long -> Wide
+df.pivot(index, columns, values)
+It does 3 things:
+- Takes index column values and makes them unique rows
+- Takes columns column values and makes them new column headers
+- Fills intersection with values
+Condition: Combination of index + columns must be unique. 
+If Delhi has 2 temps in Jan, pivot will fail with error.
+Solution for duplicates: 
+Use pivot_table() instead, it takes average:
+
+``` python
+df.pivot_table(index='month', columns='city', values='temp', aggfunc='mean')
+```
+
+2. Melt: Wide -> Long
+df.melt(id_vars, value_vars, var_name, value_name)
+It does 2 things:
+- Keeps id_vars columns as identifier
+-  Unpivots value_vars columns into 2 new columns: one for column name, one for value
+Why melt? Because wide format is hard to filter. 
+Example: In wide format, you can't easily ask "show all sales > 150" because sales are spread in Q1, Q2, Q3, Q4 columns. After melt, all sales are in 1 column, so filtering is easy.
+
+Use Case: Before plotting graph, before groupby, before filtering.
