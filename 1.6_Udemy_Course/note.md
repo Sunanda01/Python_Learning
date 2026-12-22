@@ -1048,3 +1048,37 @@ print(t)
 
 ---
 
+### K.6. Zipping and unzipping in Python is done with the built-in zipfile module.
+### 1. Zipping (create a zip)
+```python
+import zipfile
+with zipfile.ZipFile('output.zip', 'w') as z:
+    z.write('file1.txt')
+    z.write('file2.jpg')
+```
+`'w'` = write mode. Add as many `z.write()` as we want.
+
+*To zip a whole folder:*
+
+```python
+import shutil
+shutil.make_archive('output', 'zip', 'my_folder')
+```
+
+### 2. Unzipping (extract a zip)
+```python
+import zipfile
+with zipfile.ZipFile('output.zip', 'r') as z:
+    z.extractall('extracted_folder')
+```
+
+`'r'` = read mode. extractall() extracts everything to that folder.
+### 3. See files inside without extracting
+```python
+with zipfile.ZipFile('output.zip', 'r') as z:
+    print(z.namelist())
+```
+---
+
+
+
