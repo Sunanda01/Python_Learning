@@ -1088,6 +1088,7 @@ pip install pillow
 
 ```python
 from PIL import Image
+
 # 1. Open Image
 mac=Image.open('example.jpg')
 
@@ -1127,3 +1128,22 @@ image.save("image2.png")
 
 ---
 
+## M. Emails with Python
+
+
+---
+
+## N. Working with PDFs and Spreadsheet CSV File
+
+
+---
+
+## O. Web Scraping with Python
+
+
+---
+
+## P. Introduction to GUIs
+
+
+---
