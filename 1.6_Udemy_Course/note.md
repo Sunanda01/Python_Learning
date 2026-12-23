@@ -1128,22 +1128,17 @@ image.save("image2.png")
 
 ---
 
-## M. Emails with Python
+## M. Working with PDFs and Spreadsheet CSV File
 
 
 ---
 
-## N. Working with PDFs and Spreadsheet CSV File
+## N. Web Scraping with Python
 
 
 ---
 
-## O. Web Scraping with Python
-
-
----
-
-## P. Introduction to GUIs
+## O. Introduction to GUIs
 
 
 ---
