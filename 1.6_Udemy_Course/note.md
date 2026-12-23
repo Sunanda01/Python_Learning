@@ -1080,5 +1080,50 @@ with zipfile.ZipFile('output.zip', 'r') as z:
 ```
 ---
 
+## L.Working with Images `pillow`
+```python
+# Syntax
+pip install pillow
+```
 
+```python
+from PIL import Image
+# 1. Open Image
+mac=Image.open('example.jpg')
+
+# 2. Get Type
+type(mac)
+
+# 3. Display image
+mac 
+mac.show
+
+# 4. Size
+mac.size          #(width, height)
+
+# 5. filename
+mac.filename
+
+# 6. Get format description
+mac.format_description
+
+# 7. To crop img
+mac.crop(0,0,100,100)          # (left, upper, right, lower)
+
+# 8. Resize image
+mac.resize((val1,val2))
+
+# 9. Rotate img
+mac.rotate(90)
+
+# 10. Color Transparency
+#  RGBA code
+image.putalpha(val)
+image1.paste(im=image2,box=(0,0),mask=image2)
+
+# 11. Save image
+image.save("image2.png")
+```
+
+---
 
