@@ -1127,13 +1127,3 @@ image.save("image2.png")
 ```
 
 ---
-
-## M. Working with PDFs and Spreadsheet CSV File
-
-
----
-
-## N. Web Scraping with Python
-
-
----
