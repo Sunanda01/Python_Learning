@@ -1137,8 +1137,3 @@ image.save("image2.png")
 
 
 ---
-
-## O. Introduction to GUIs
-
-
----
